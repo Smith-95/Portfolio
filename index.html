@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Digital + Analog Neon Clock</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container-wrap">
+    <div id="digitalClock" class="clock-box" title="Click to switch to analog">
+      <div id="time">00:00:00</div>
+      <div id="date">Loading...</div>
+      <div class="hint">Click the clock to switch view</div>
+    </div>
+
+    <div id="analogClock" class="analog-box" title="Click to switch to digital">
+      <div class="clock" id="clockFace">
+        <div class="hand hour" id="hour"></div>
+        <div class="hand minute" id="minute"></div>
+        <div class="hand second" id="second"></div>
+        <div class="center"></div>
+      </div>
+      <div class="hint">Click the clock to switch view</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

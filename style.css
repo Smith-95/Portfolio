@@ -1,0 +1,96 @@
+:root {
+  --neon:#00eaff;
+  --bg:#0b1220;
+}
+
+* { box-sizing:border-box; }
+html,body { margin:0; height:100%; font-family:Arial, sans-serif; color:#fff; }
+
+body {
+  min-height:100vh;
+  background:var(--bg) url("https://images.unsplash.com/photo-1503264116251-35a269479413") center/cover no-repeat;
+}
+
+body::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.45);
+  z-index:0;
+}
+
+.container-wrap {
+  position:relative;
+  z-index:1;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:40px;
+}
+
+.clock-box, .analog-box {
+  padding:18px 25px;
+  min-width:240px;
+  background:rgba(0,0,0,0.4);
+  border-radius:10px;
+  text-align:center;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.clock-box:hover, .analog-box:hover {
+  transform:scale(1.04);
+}
+
+/* Digital clock */
+#time {
+  font-size:40px;
+  color:var(--neon);
+  text-shadow:0 0 10px var(--neon);
+}
+
+#date {
+  margin-top:5px;
+  color:var(--neon);
+}
+
+/* Analog clock */
+#analogClock { display:none; }
+
+.clock {
+  width:200px;
+  height:200px;
+  border-radius:50%;
+  border:5px solid rgba(255,255,255,0.2);
+  margin:auto;
+  position:relative;
+}
+
+.hand {
+  position:absolute;
+  left:50%;
+  bottom:50%;
+  transform-origin:bottom;
+  background:#fff;
+}
+
+.hour { width:6px; height:55px; }
+.minute { width:4px; height:75px; }
+.second {
+  width:3px;
+  height:90px;
+  background:var(--neon);
+  box-shadow:0 0 10px var(--neon);
+}
+
+.center {
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:var(--neon);
+  position:absolute;
+  top:95px;
+  left:95px;
+}
